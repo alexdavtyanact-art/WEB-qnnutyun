@@ -1,3 +1,4 @@
+document.addEventListener('DOMContentLoaded', () => {
 const burger = document.querySelector('.burger');
 const nav = document.querySelector('nav');
 
@@ -27,4 +28,5 @@ dots.forEach((dot, i) => {
 document.querySelector('form').addEventListener('submit', (e) => {
     e.preventDefault();
     e.target.reset();
+});
 });
